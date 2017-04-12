@@ -1,7 +1,7 @@
 Welcome to the Pongball wiki!
 
 Game Design
-* ![Initial design notes](design-notes)
+* [Initial design notes](design-notes)
 * [Longer term ideas](longer-term-ideas)
 
 Project Details
