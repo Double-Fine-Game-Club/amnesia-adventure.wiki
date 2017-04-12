@@ -1,13 +1,13 @@
 Welcome to the Pongball wiki!
 
 Game Design
-* ![Initial Design Notes](design-notes)
-* ![Longer Term Ideas](longer-term-ideas)
+* ![Initial design notes](design-notes)
+* [Longer term ideas](longer-term-ideas)
 
 Project Details
 * ![Contributor Roster](contributor-roster)
 * [Contribution guidelines and licencing](contribution-guidelines-and-licencing)
-* [Press Materials - Logos and other assets](Press-materials)
+* [Press materials - logos and other assets](Press-materials)
 
 Development Notes
 * [How to use Git](how-to-use-git)
@@ -18,10 +18,12 @@ Development Notes
 * [Build guide](build-guide)
 
 Asset Creation Guides
+* ![Asset suggestions](asset-suggestion-list)
 * ![Balls](ball-guide)
 * ![Paddles](paddle-guide)
 * ![Obstacles](obstacle-guide)
 * ![Levels](level-guide)
+* ![Backgrounds](background-guide)
 * ![Menus](menu-guide)
 * ![Sounds](sound-guide)
 * ![Music](music-guide)
