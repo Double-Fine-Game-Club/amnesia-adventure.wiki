@@ -1,7 +1,7 @@
 Welcome to the Pongball wiki!
 
 Game Design
-* [Initial design notes](design-notes)
+* [Initial design notes](design-notes) (needs work)
 * [Longer term ideas](longer-term-ideas)
 
 Project Details
@@ -13,7 +13,7 @@ Development Notes
 * [How to use Git](how-to-use-git)
 * [Issue/bug list](https://github.com/Double-Fine-Game-Club/pongball/issues)
 * [Todo board](https://github.com/Double-Fine-Game-Club/pongball/projects)
-* [Folder Structure and Naming Conventions](folder-structure-and-naming-conventions)
+* [Folder Structure and Naming Conventions](folder-structure-and-naming-conventions) (needs work)
 * [Third party guidelines](Third-party-guidelines)
 * [Build guide](build-guide)
 
