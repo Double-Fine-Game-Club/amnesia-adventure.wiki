@@ -15,8 +15,8 @@ Initial direction for the project has been provided by community members lightso
 # Logos And Artwork
 ### Concept Art & Development Shots
 Initial pitch concept art
-![lightsoda_concept](https://cloud.githubusercontent.com/assets/1570520/24940399/335a1d8a-1f86-11e7-9d83-b54ceaff32db.jpg)
-![cheese_concept](https://cloud.githubusercontent.com/assets/1570520/24940390/264b1fc2-1f86-11e7-9002-be8cd8822a84.png)
+[![lightsoda_concept](https://cloud.githubusercontent.com/assets/1570520/24940399/335a1d8a-1f86-11e7-9d83-b54ceaff32db.jpg)](https://cloud.githubusercontent.com/assets/1570520/24940399/335a1d8a-1f86-11e7-9d83-b54ceaff32db.jpg)
+[![cheese_concept](https://cloud.githubusercontent.com/assets/1570520/24940390/264b1fc2-1f86-11e7-9002-be8cd8822a84.png)](https://cloud.githubusercontent.com/assets/1570520/24940390/264b1fc2-1f86-11e7-9002-be8cd8822a84.png)
 ### Logo
 Initial placeholder logo
-![placeholder_logo](https://cloud.githubusercontent.com/assets/1570520/24940523/edd4c2f0-1f86-11e7-9c8a-e54ec2a0eef1.png)
+[![placeholder_logo](https://cloud.githubusercontent.com/assets/1570520/24940523/edd4c2f0-1f86-11e7-9c8a-e54ec2a0eef1.png)](https://cloud.githubusercontent.com/assets/1570520/24940523/edd4c2f0-1f86-11e7-9c8a-e54ec2a0eef1.png)
