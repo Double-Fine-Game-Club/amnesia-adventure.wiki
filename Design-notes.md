@@ -14,6 +14,9 @@ We are developing Pongball to be a 3D game with networked multiplayer and suppor
 
 # Mechanics
 
+## Player selection
+At the start of a match, each player gets to select their character, the selection should show what the character looks like and it's associated attributes.
+
 ## Player movement
 Players move on two axes, using keyboard or gamepad. Horizontal (into the field) movement is restricted to your side of the field. Ball movement is determined by impact point.
 
@@ -39,7 +42,7 @@ Player abilities should be limited to a cooldown and might include
 * Temporary change ball physical properties (mass, scale, bounciness?)
 * Reverse ball direction
 
-Should player abilities be specific to a paddle/avatar class/type?
+Each character has one unique ability, we might go with two time permitting.
 
 Should player abilities charge up based on paddle/obstacle bounces rather than be on a cooldown?
 
