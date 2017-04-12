@@ -13,7 +13,7 @@ Development Notes
 * [How to use Git](how-to-use-git)
 * [Issue/bug list](https://github.com/Double-Fine-Game-Club/pongball/issues)
 * [Todo board](https://github.com/Double-Fine-Game-Club/pongball/projects)
-* ![Folder Structure and Naming Conventions](folder-structure-and-naming-conventions)
+* [Folder Structure and Naming Conventions](folder-structure-and-naming-conventions)
 * [Third party guidelines](Third-party-guidelines)
 * [Build guide](build-guide)
 
