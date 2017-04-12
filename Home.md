@@ -5,7 +5,7 @@ Game Design
 * [Longer term ideas](longer-term-ideas)
 
 Project Details
-* ![Contributor roster](contributor-roster)
+* Todo: [Contributor roster](contributor-roster) (this is about matching up usernames to ease communication rather than role assignment)
 * [Contribution guidelines and licencing](contribution-guidelines-and-licencing)
 * [Press materials - logos and other assets](Press-materials)
 
