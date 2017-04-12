@@ -87,7 +87,7 @@ $  git reset HEAD <filename>
 Finally, to save your changes you should use the commit command. It's very important to add a meaningful message on what you have done. This is good practice so others understand your commits. So for example:
 
 ```Tcsh
-$ git commit -m "Issue #33: Fixed cart catching fire when space is pressed"
+$ git commit -m "Issue #33: Fixed ball catching fire when space is pressed"
 ```
 
 We will not going into further details here on these basic commands, you can find a lot more [right here](http://git-scm.com/book/en/Git-Basics-Recording-Changes-to-the-Repository)
@@ -100,21 +100,21 @@ The main branch is called 'master'. This is where the latest code is always avai
 Recommended reading: [here](http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging)
 
 ## Creating a new branch
-Suppose you want to create a new cart model. Then let's create a branch for that
+Suppose you want to create a new ball model. Then let's create a branch for that
 
 ```Tcsh
-$ git checkout -b my_cart_model
+$ git checkout -b my_ball_model
 ```
 Note that the '-b' switch creates the branch, and the checkout command switches to that branch. if you don't like using that switch and prefer using 2 commands then do the following:
 ```Tcsh
-$ git branch my_cart_model
-$ git checkout my_cart_model
+$ git branch my_ball_model
+$ git checkout my_ball_model
 ```
 
 Using the above single command or two commands is equivalent so use whatever you find easier and less error-prone.
 
 ## Multiple branches
-You can have as many branches as you'd like. Suppose you are still in the middle of creating your cart and would like to add a new tree type. This has nothing to do with the cart, so we should branch off from the master again.
+You can have as many branches as you'd like. Suppose you are still in the middle of creating your ball and would like to add a new tree type. This has nothing to do with the ball, so we should branch off from the master again.
 First go back to the master branch
 ```Tcsh
 $ git checkout master
@@ -129,7 +129,7 @@ $ git checkout -b great_tree
 At some point you'll want to merge changes of your branch back to master. This is rather simple, just switch to master and merge:
 ```Tcsh
 $ git checkout master
-$ git merge my_cart_model
+$ git merge my_ball_model
 ```
 
 ## Merging master to branches
