@@ -14,6 +14,9 @@ We are developing Pongball to be a 3D game with networked multiplayer and suppor
 
 # Mechanics
 
+## Camera
+The camera will be top-down, with a close FOV to almost look ortographic, will full table in view.
+
 ## Player selection
 At the start of a match, each player gets to select their character, the selection should show what the character looks like and it's associated attributes.
 
