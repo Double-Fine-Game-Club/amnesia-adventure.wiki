@@ -5,7 +5,7 @@ Game Design
 * [Longer term ideas](longer-term-ideas)
 
 Project Details
-* ![Contributor Roster](contributor-roster)
+* ![Contributor roster](contributor-roster)
 * [Contribution guidelines and licencing](contribution-guidelines-and-licencing)
 * [Press materials - logos and other assets](Press-materials)
 
