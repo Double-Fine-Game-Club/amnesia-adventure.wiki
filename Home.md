@@ -6,7 +6,7 @@ Game Design
 
 Project Details
 * [Contributor Roster](contributor-roster)
-* [Contribution Guidelines](contribution-guidelines-and-licencing)
+* [Contribution guidelines and licencing](contribution-guidelines-and-licencing)
 * [Press Materials - Logos and other assets](Press-materials)
 
 Development Notes
