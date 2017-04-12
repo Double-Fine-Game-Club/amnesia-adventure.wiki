@@ -25,26 +25,26 @@ At the start of the game, one player will be selected as the "server" (like in t
 
 After a goal is scored, the next player becomes the "server", looping through all available players until the game is over.
 
-Should the "server" role be assigned based on who won the last point?
+_Should the "server" role be assigned based on who won the last point?_
 
-Should the the serving player be able to hold down the button or use a stick to indicate how fast the ball should be served?
+_Should the the serving player be able to hold down the button or use a stick to indicate how fast the ball should be served?_
 
-Should we allow players to control serve angle?
+_Should we allow players to control serve angle?_
 
-If we move to 2D player movement, we can just place the ball within the player's area of movement and reset their paddle to behind it?
+_If we move to 2D player movement, we can just place the ball within the player's area of movement and reset their paddle to behind it?_
 
 ## Player abilities
 Player abilities should be limited to a cooldown and might include
 
-* Placing temporary physical obstructions (how are they positioned?)
-* Placing temporary visual obstructions (how are they positioned?)
-* Temporary manual steering control (left/right steering?)
-* Temporary change ball physical properties (mass, scale, bounciness?)
+* Placing temporary physical obstructions (_how are they positioned?_)
+* Placing temporary visual obstructions (_how are they positioned?_)
+* Temporary manual steering control (_left/right steering?_)
+* Temporary change ball physical properties (_mass, scale, bounciness?_)
 * Reverse ball direction
 
 Each character has one unique ability, we might go with two time permitting.
 
-Should player abilities charge up based on paddle/obstacle bounces rather than be on a cooldown?
+_Should player abilities charge up based on paddle/obstacle bounces rather than be on a cooldown?_
 
 ## Goals
 
