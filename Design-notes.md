@@ -1,3 +1,5 @@
+**This document is incomplete! Get this sorted before opening up community contribution!!! \o/**
+
 Here are some notes on the kind of game we're aiming for Pongball to be!
 
 # Pitch Concept
