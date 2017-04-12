@@ -7,7 +7,7 @@
 
 **Pongball** uses an open contribution policy where community members from around the world are welcome and encouraged to contribute whatever they can and iterate on each others' work.
 
-Development of **Pongball** is coordinated via GitHub issues, the [#community-amnesia-fortnight IRC channel](http://mibbit.com/#community-amnesia-fortnight@irc.foonetic.net) on irc.foonetic.net, and the [Double Fine forums](https://forums.doublefine.com/forum/71-community-projects-pongball-friends/).
+Development of **Pongball** is coordinated via GitHub issues, the [#community-amnesia-fortnight IRC channel](http://chat.mibbit.com/?channel=%23amnesia-fortnight-community&server=irc.foonetic.net) on irc.foonetic.net, and the [Double Fine forums](https://forums.doublefine.com/forum/71-community-projects-pongball-friends/).
 
 Initial direction for the project has been provided by community members lightsoda, bobsayshilol and Cheeseness. Once a solid, playable prototype has been achieved, the community will branch out to address [longer term ideas](longer-term-ideas).
 
