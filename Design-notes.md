@@ -21,7 +21,12 @@ The camera will be top-down, with a close FOV to almost look ortographic, will f
 At the start of a match, each player gets to select their character, the selection should show what the character looks like and it's associated attributes.
 
 ## Player movement
-Players move on two axes, using keyboard or gamepad. Horizontal (into the field) movement is restricted to your side of the field. Ball movement is determined by impact point.
+Players move on two axes, using keyboard or gamepad. Horizontal (into the field) movement is restricted to your side of the field. Ball movement is determined by the players collision component.
+
+## Player visuals and animation
+Mechanically players behave like regular paddles, i.e. where the ball collides with the player determines how it rebounds.
+
+Visually we can have animations that trigger, like a swing when colliding with the ball, but this is just a visual flair and doesn't affect ball movement.
 
 ## Serving
 At the start of the game, one player will be selected as the "server" (like in tennis). The ball will appear attached to their paddle, allowing them to position themselves before launching the ball by pressing a button.
