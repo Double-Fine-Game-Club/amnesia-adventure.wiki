@@ -21,8 +21,6 @@ If you do have past experience with git, it's still a good idea to check out our
  * [Pull Requests](#pull-requests)
 * [Mistakes and Pitfalls](#mistakes-and-pitfalls)
  * [Adding Unwanted Files](#adding-unwanted-files)
-* [Bad Golf: Community Edition Specific Notes](#bad-golf-community-edition-specific-notes)
- * [23rd of February history changes](#23rd-of-february-history-changes)
 * [TBD](#tbd)
 
 
@@ -45,16 +43,16 @@ In github it's rather simple to fork, just click on the button and a forked repo
 We are pretty much done with the github web interface for now, so get comfortable. The next step is to clone your forked repository to your local machine. Cloning is actually just like forking, but in this case you will be using git. Go to the parent directory where you'd like to clone your repository.
 
 ```Tcsh
-$ git clone https://github.com/<username>/bad-golf-community-edition.git
+$ git clone https://github.com/<username>/pongball.git
 ```
 Where <username> is your github user name.
-This command will create a subdirectory called bad-golf-community-edition and copy all the files in the repository.
+This command will create a subdirectory called pongball and copy all the files in the repository.
 
 ## Setting up Remotes
 So now you have 2 of your cloned repositories. The first is the github fork and the second is your local clone. When you cloned the repository git automatically added a remote called 'origin'. Whenever you commit your changes to git it saves them only locally. If you would like to update your changes to your forked repository you will have to push your changes (more on that later). Before we do that, we should add a second remote repository, which is the main repository. This is normally called upstream (you should use the same naming convention so you can easily follow other instructions later)
 ```Tcsh
-$ cd bad-golf-community-edition
-$ git remote add upstream https://github.com/Double-Fine-Game-Club/bad-golf-community-edition.git
+$ cd pongball
+$ git remote add upstream https://github.com/Double-Fine-Game-Club/pongball.git
 ```
 
 ## Committing your changes
