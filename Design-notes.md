@@ -15,9 +15,7 @@ We are developing Pongball to be a 3D game with networked multiplayer and suppor
 # Mechanics
 
 ## Player movement
-Players move on two axes, using keyboard or gamepad. Horizontal (into the field) movement is restricted to your side of the field.
-
-Should movement speed/direction impact on resulting ball angle?
+Players move on two axes, using keyboard or gamepad. Horizontal (into the field) movement is restricted to your side of the field. Ball movement is determined by impact point.
 
 ## Serving
 At the start of the game, one player will be selected as the "server" (like in tennis). The ball will appear attached to their paddle, allowing them to position themselves before launching the ball by pressing a button.
