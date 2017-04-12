@@ -8,14 +8,14 @@ You can find the original pitch in [this forum thread](https://forums.doublefine
 
 Pongball is Pong meets pinball in a frantic team based multiplayer experience. The core gameplay is similar to pong, but with a twist: instead of Pong's empty playing field, teams must battle each other with the help of - or obstructed by - pinball-style elements like bumpers, triggers and slingshots.
 
-**Pongball** borrows core gameplay from Pong and spices up ball handling and point mechanics with bumpers, ramps, triggers and other elements commonly found in pinball tables. Players are divided into teams of two (or more?) and score points by getting a ball through their opponents' goal. Players might be represented as characters rather than paddles, and will have (unique?) special abilities that can affect the behaviour of the ball or other players' avatars.
+**Pongball** borrows core gameplay from Pong and spices up ball handling and point mechanics with bumpers, ramps, triggers and other elements commonly found in pinball tables. Players are divided into teams of two (or more?) and score points by getting a ball through their opponents' goal. Players might be represented as characters rather than paddles, and will have unique special abilities that can affect the behaviour of the ball or other players' avatars.
 
 We are developing Pongball to be a 3D game with networked multiplayer and support for AI players. Contributed assets can explore varying aesthetics.
 
 # Mechanics
 
 ## Player movement
-Players should use a gamepad or keyboard to move their paddles/avatars along an axis (do we want to expand this out to 2 dimensions?) to deflect the ball towards players' goals.
+Players move on two axes, using keyboard or gamepad. Horizontal (into the field) movement is restricted to your side of the field.
 
 Should movement speed/direction impact on resulting ball angle?
 
