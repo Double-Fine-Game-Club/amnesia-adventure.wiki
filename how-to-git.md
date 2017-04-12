@@ -1,7 +1,7 @@
 Git is a distributed source control system, which keeps track of all changes made to files within a "repository", and provides tools for navigating these histories and merging with changes from others.
 
 If you haven't used Git before, please take the time to learn how to use it. This page is not a full tutorial, but it will point you to the right direction.
-If you do have past experience with git, it's still a good idea to check out our best practices. These are pretty standard stuff, but try make sure you are aligned with it.
+If you do have past experience with git, it's still a good idea to check out our best practices. This is pretty standard stuff, but try make sure you are aligned with it.
 
 ##### Table of Contents 
 
