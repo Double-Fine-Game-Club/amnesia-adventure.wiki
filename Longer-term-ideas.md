@@ -4,4 +4,6 @@ It's important to consider these features as undecided upon, but open for consid
 
 Feel fee to add stuff!
 
+
+# General ideas
 * This list is currently empty! Yay!
