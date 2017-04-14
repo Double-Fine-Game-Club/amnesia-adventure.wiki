@@ -1,5 +1,13 @@
 When creating builds, there are a few things to keep in mind.
 
+## Asset Bundles
+
+Before building Pongball, asset bundles must be generated. These contain some of the Pongball's switchable content, and without them the game will not function correctly.
+
+To generate asset bundles for the platform you are running the Unity editor on, either select `AssetBundles->Build Asset Bundles` from the Assets menu, or right click on any folder in the Project panel and select the `AssetBundles->Build Asset Bundles` option from the context menu.
+
+Asset bundles are platform specific and need to be generated for each platform. To build asset bundles for a specific platform, change the `Target Platform` dropdown in the Build Settings dialog to the desired platform and then select `AssetBundles->Build Target Asset Bundles` from the Assets menu or right click context menu in the Project panel.
+
 ## Build Options
 
 For Windows builds, build 32 bit for broader compatibility, for Mac OS, build Universal builds, and for Linux, use the option to build both 64 and 32 bit versions.
