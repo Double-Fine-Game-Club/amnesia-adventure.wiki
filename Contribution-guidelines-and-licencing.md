@@ -17,7 +17,7 @@ When committing, please be descriptive in commit messages!
 
 *Please read and understand the licence terms. If you're not comfortable with this licencing, please avoid contributing directly to the project (by all means offer feedback and participate in discussion though!).*
 
-Pongball itself is [MIT licenced](https://opensource.org/licenses/MIT), and all contributions are expected to be similarly licenced with two exceptions:
+Amnesia Adventure itself is [MIT licenced](https://opensource.org/licenses/MIT), and all contributions are expected to be similarly licenced with two exceptions:
 
 * Third party dependencies
 * Otherwise protected/owned works
