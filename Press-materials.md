@@ -23,4 +23,4 @@ Initial pitch concept art
 [![1cbhhog](https://cloud.githubusercontent.com/assets/1570520/25068869/bf85fc04-22b3-11e7-9613-0e4572c3c23a.png)](https://cloud.githubusercontent.com/assets/1570520/25068869/bf85fc04-22b3-11e7-9613-0e4572c3c23a.png)
 ### Logo
 Initial placeholder logo
-[![placeholder_logo](https://cloud.githubusercontent.com/assets/1570520/25068860/92544902-22b3-11e7-81d2-3e594c8c9167.png)](https://cloud.githubusercontent.com/assets/1570520/25068860/92544902-22b3-11e7-81d2-3e594c8c9167.png)
+[![placeholder_logo](https://cloud.githubusercontent.com/assets/1570520/25068913/20f037d8-22b5-11e7-84d8-e8dc4d6fb439.png)](https://cloud.githubusercontent.com/assets/1570520/25068913/20f037d8-22b5-11e7-84d8-e8dc4d6fb439.png)
