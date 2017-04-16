@@ -1,4 +1,4 @@
-Welcome to the Pongball wiki!
+Welcome to the Amnesia Adventure wiki!
 
 Game Design
 * [Initial design notes](design-notes) (needs work)
@@ -11,23 +11,15 @@ Project Details
 
 Development Notes
 * [How to use Git](how-to-use-git)
-* [Issue/bug list](https://github.com/Double-Fine-Game-Club/pongball/issues)
-* [Todo board](https://github.com/Double-Fine-Game-Club/pongball/projects)
+* [Issue/bug list](https://github.com/Double-Fine-Game-Club/amnesia-adventure/issues)
+* [Todo board](https://github.com/Double-Fine-Game-Club/amnesia-adventure/projects)
 * [Folder Structure and Naming Conventions](folder-structure-and-naming-conventions) (needs work)
 * [Third party guidelines](Third-party-guidelines)
-* [Build guide](build-guide)
+* Todo: [Build guide](build-guide)
 
 Asset Creation Guides
 
-_Until individual guides are done, I recommend downloading the source blend file from the asset repo as a reference point if you want to get started on modelling_
-
-* [General asset creation guidelines](General-asset-guidelines)
-* Todo: [Asset suggestions](asset-suggestion-list)
-* Todo: [Balls](ball-guide)
-* Todo: [Paddles](paddle-guide)
-* Todo: [Obstacles](obstacle-guide)
-* Todo: [Levels](level-guide)
-* Todo: [Backgrounds](background-guide)
-* Todo: [Menus](menu-guide)
-* Todo: [Sounds](sound-guide)
-* Todo: [Music](music-guide)
+* Todo: [Characters](character-guide)
+* Todo: [Objects](objects-guide)
+* Todo: [Scenes](scenes-guide)
+* Todo: [Dialogue](dialogue-guide)
