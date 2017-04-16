@@ -43,16 +43,16 @@ In github it's rather simple to fork, just click on the button and a forked repo
 We are pretty much done with the github web interface for now, so get comfortable. The next step is to clone your forked repository to your local machine. Cloning is actually just like forking, but in this case you will be using git. Go to the parent directory where you'd like to clone your repository.
 
 ```Tcsh
-$ git clone https://github.com/<username>/pongball.git
+$ git clone https://github.com/<username>/amnesia-adventure.git
 ```
 Where <username> is your github user name.
-This command will create a subdirectory called pongball and copy all the files in the repository.
+This command will create a subdirectory called amnesia-adventure and copy all the files in the repository.
 
 ## Setting up Remotes
 So now you have 2 of your cloned repositories. The first is the github fork and the second is your local clone. When you cloned the repository git automatically added a remote called 'origin'. Whenever you commit your changes to git it saves them only locally. If you would like to update your changes to your forked repository you will have to push your changes (more on that later). Before we do that, we should add a second remote repository, which is the main repository. This is normally called upstream (you should use the same naming convention so you can easily follow other instructions later)
 ```Tcsh
-$ cd pongball
-$ git remote add upstream https://github.com/Double-Fine-Game-Club/pongball.git
+$ cd amnesia-adventure
+$ git remote add upstream https://github.com/Double-Fine-Game-Club/amnesia-adventure.git
 ```
 
 ## Committing your changes
@@ -87,7 +87,7 @@ $  git reset HEAD <filename>
 Finally, to save your changes you should use the commit command. It's very important to add a meaningful message on what you have done. This is good practice so others understand your commits. So for example:
 
 ```Tcsh
-$ git commit -m "Issue #33: Fixed ball catching fire when space is pressed"
+$ git commit -m "Issue #33: Fixed verb bar catching fire when space is pressed"
 ```
 
 We will not going into further details here on these basic commands, you can find a lot more [right here](http://git-scm.com/book/en/Git-Basics-Recording-Changes-to-the-Repository)
@@ -100,21 +100,21 @@ The main branch is called 'master'. This is where the latest code is always avai
 Recommended reading: [here](http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging)
 
 ## Creating a new branch
-Suppose you want to create a new ball model. Then let's create a branch for that
+Suppose you want to create a new character sprite. Then let's create a branch for that
 
 ```Tcsh
-$ git checkout -b my_ball_model
+$ git checkout -b my_character
 ```
 Note that the '-b' switch creates the branch, and the checkout command switches to that branch. if you don't like using that switch and prefer using 2 commands then do the following:
 ```Tcsh
-$ git branch my_ball_model
-$ git checkout my_ball_model
+$ git branch my_character
+$ git checkout my_character
 ```
 
 Using the above single command or two commands is equivalent so use whatever you find easier and less error-prone.
 
 ## Multiple branches
-You can have as many branches as you'd like. Suppose you are still in the middle of creating your ball and would like to add a new tree type. This has nothing to do with the ball, so we should branch off from the master again.
+You can have as many branches as you'd like. Suppose you are still in the middle of creating your character and would like to add a new background. This has nothing to do with the character, so we should branch off from the master again.
 First go back to the master branch
 ```Tcsh
 $ git checkout master
@@ -122,14 +122,14 @@ $ git checkout master
 
 Now, simply create your second branch
 ```Tcsh
-$ git checkout -b great_tree
+$ git checkout -b great_background
 ```
 
 ## Merging branches to master
 At some point you'll want to merge changes of your branch back to master. This is rather simple, just switch to master and merge:
 ```Tcsh
 $ git checkout master
-$ git merge my_ball_model
+$ git merge my_character
 ```
 
 ## Merging master to branches
