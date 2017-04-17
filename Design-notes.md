@@ -15,11 +15,11 @@ The adventurer's appearance - gender, race, species - can also change per memory
 
 ## Suggested story ideas
 (note: some may be alternatives to/contradict the current ideas in place)
-* The character changing appearance is due to a cloaking device
-* the mystery is them trying to figure out why they retired. They have woken up one day in their room and they try to take a job but get told they have retired.
 * you've always wondered why this mysterious person kept showing up in your life but were never able to examine the clues. Now a new piece of tech has been developed that allows you to do so.
 * a young space-detective comes to visit you one day because they're trying to piece together the identity of a mastermind criminal, and for whatever reason clues to their identity are scattered in your memories
 * a former sidekick or fellow adventurer comes to visit you one day. They know that you always felt the presence of this mysterious figure but could never gather any evidence - now they've gained access to this tech that will allow the protagonist to travel into and interact with their memories and gather these clues. We could also see younger them in one or more of the memories.
+* The character changing appearance is due to a cloaking device
+* the mystery is them trying to figure out why they retired. They have woken up one day in their room and they try to take a job but get told they have retired.
 
 ## Suggested mechanics
 (note: some may be alternatives to/contradict the current ideas in place)
