@@ -2,8 +2,8 @@ To keep this project achievable in the short term, there are a lot of ideas that
 
 It's important to consider these features as undecided upon, but open for consideration. Inclusion on this page doesn't guarantee that something will get in, nor will it necessarily mean that it will be put off forever.
 
-Feel fee to add stuff!
+Feel free to add stuff!
 
-
-# General ideas
-* This list is currently empty! Yay!
+## General ideas
+* Piecing together the solution to the mystery yourself from the clues (e.g. working out which are real and which are fake)
+* 
