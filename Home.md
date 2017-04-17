@@ -1,7 +1,7 @@
 Welcome to the Amnesia Adventure wiki!
 
 Game Design
-* [Initial design notes](design-notes) (needs work)
+* [Initial design notes](design-notes)
 * [Longer term ideas](longer-term-ideas)
 
 Project Details
