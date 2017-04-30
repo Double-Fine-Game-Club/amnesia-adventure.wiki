@@ -7,12 +7,12 @@ If anybody is keen on working on a particular aspect, please look through the [i
 * Jennifer McMurray (known on forums as JenniBee, Jenni and Jennifer)
 * Cheeseness (also known as ValiantCheese)
 * fleskesvor (also known as flesk)
-*jctwood
-*KGuNN
-*kednar
-*WavingPeople
-*Mythalore
-*etisdew
+* jctwood
+* KGuNN
+* kednar
+* WavingPeople
+* Mythalore
+* etisdew
 
 If you're not on here, feel free to add yourself!
 
