@@ -13,6 +13,8 @@ If anybody is keen on working on a particular aspect, please look through the [i
 * WavingPeople
 * Mythalore
 * etisdew
+* germila
+* kyle3wynn
 
 If you're not on here, feel free to add yourself!
 
